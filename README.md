@@ -17,7 +17,7 @@
 
   <tr>
     <td width="64%" valign="top">
-      <p><strong>I'm Omar Asim</strong>, a Computer Science student and developer interested in building useful software at the intersection of <strong>software engineering, artificial intelligence, and connected hardware</strong>. I enjoy taking ideas from research and system design through implementation, integration, testing, and iteration. My projects range from full-stack applications and AI-assisted research tools to mobile software and ESP32-based devices. I'm especially interested in understanding how systems work end-to-end: how interfaces communicate with APIs, how data is stored and retrieved, how AI features are evaluated, and how software can interact with the physical world.</p>
+      <p><strong>I'm Omar Asim</strong>, a Computer Science student and developer interested in building useful software at the intersection of software engineering, artificial intelligence, and connected hardware. I enjoy taking ideas from research and system design through implementation, integration, testing, and iteration. My projects range from full-stack applications and AI-assisted research tools to mobile software and ESP32-based devices. I'm especially interested in understanding how systems work end-to-end: how interfaces communicate with APIs, how data is stored and retrieved, how AI features are evaluated, and how software can interact with the physical world.</p>
   </tr>
 
 <h2 align="center" id="selected-projects">Selected projects</h2>
