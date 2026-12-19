@@ -12,24 +12,13 @@
   <a href="#connect">CONNECT</a>
 </p>
 
----
 
 <h2 align="center" id="about">About me</h2>
 
-<table>
   <tr>
     <td width="64%" valign="top">
-      <p><strong>I'm Omar Asim</strong>, a Computer Science student and developer interested in building useful software at the intersection of <strong>software engineering, artificial intelligence, and connected hardware</strong>.</p>
-      <p>I enjoy taking ideas from research and system design through implementation, integration, testing, and iteration. My projects range from full-stack applications and AI-assisted research tools to mobile software and ESP32-based devices.</p>
-      <p>I'm especially interested in understanding how systems work end-to-end: how interfaces communicate with APIs, how data is stored and retrieved, how AI features are evaluated, and how software can interact with the physical world.</p>
-    </td>
-    <td width="36%" valign="middle" align="center">
-      <img src="https://github.com/omarasim6.png" width="170" alt="Omar Asim GitHub avatar" />
-    </td>
+      <p><strong>I'm Omar Asim</strong>, a Computer Science student and developer interested in building useful software at the intersection of <strong>software engineering, artificial intelligence, and connected hardware</strong>. I enjoy taking ideas from research and system design through implementation, integration, testing, and iteration. My projects range from full-stack applications and AI-assisted research tools to mobile software and ESP32-based devices. I'm especially interested in understanding how systems work end-to-end: how interfaces communicate with APIs, how data is stored and retrieved, how AI features are evaluated, and how software can interact with the physical world.</p>
   </tr>
-</table>
-
----
 
 <h2 align="center" id="selected-projects">Selected projects</h2>
 
@@ -46,12 +35,6 @@
       <h3 align="center">JARVIS AI Smart Clock</h3>
       <p align="center"><sub>EMBEDDED SYSTEMS · FLUTTER · ESP32</sub></p>
       <p>A smart-clock prototype pairing an ESP32-based device with a Flutter companion app over Bluetooth Low Energy.</p>
-      <ul>
-        <li>ESP32 firmware with OLED and DS3231 RTC integration.</li>
-        <li>DHT22 temperature and humidity monitoring.</li>
-        <li>BLE-based device communication and alarm controls.</li>
-        <li>Flutter interface for clock settings and device management.</li>
-      </ul>
       <p><strong>Stack:</strong> Dart, Flutter, C++, Arduino, ESP32, BLE.</p>
       <p align="center"><a href="https://github.com/omarasim6/JARVIS-AI-Smart-Clock"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-173F32?style=for-the-badge&logo=github&logoColor=white" alt="View JARVIS repository" /></a></p>
     </td>
@@ -64,15 +47,8 @@
       <h3 align="center">Synaptara</h3>
       <p align="center"><sub>AI APPLICATIONS · FULL STACK · RESEARCH</sub></p>
       <p>A full-stack research-assistant prototype exploring AI-supported research discovery, organisation, and information workflows.</p>
-      <ul>
-        <li>Research dashboard, saved papers, and reports.</li>
-        <li>Curated paper-search corpus and AI-assisted workflows.</li>
-        <li>Sage assistant grounded in a project knowledge base.</li>
-        <li>FastAPI backend, PostgreSQL, authentication, and subscription infrastructure.</li>
-      </ul>
       <p><strong>Stack:</strong> TypeScript, Next.js, Python, FastAPI, PostgreSQL, Docker, Ollama.</p>
       <p align="center"><a href="https://github.com/omarasim6/Synaptara-AI-Research-Assistant"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-173F32?style=for-the-badge&logo=github&logoColor=white" alt="View Synaptara repository" /></a></p>
-      <p align="center"><sub>Research-source ingestion and production-grade retrieval are areas for further development; the current paper search uses a curated corpus.</sub></p>
     </td>
   </tr>
   <tr>
@@ -85,12 +61,6 @@
       <h3 align="center">Morrowe</h3>
       <p align="center"><sub>FRONTEND ENGINEERING · NEXT.JS · UI/UX</sub></p>
       <p>A responsive e-commerce demonstration for a sustainable everyday-products brand, built as a university project.</p>
-      <ul>
-        <li>Product catalogue, filtering, and product pages.</li>
-        <li>Cart, wishlist, bundles, and promotional offers.</li>
-        <li>Simulated checkout and order-tracking journey.</li>
-        <li>Reusable components and a documented design-token system.</li>
-      </ul>
       <p><strong>Stack:</strong> JavaScript, React, Next.js, Tailwind CSS, Zod, Docker.</p>
       <p align="center">
         <a href="https://morrowe-webapp.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-557C66?style=for-the-badge&logo=vercel&logoColor=white" alt="Morrowe live demo" /></a>
@@ -107,12 +77,6 @@
       <h3 align="center">DernSupport</h3>
       <p align="center"><sub>FULL STACK · REACT · FIREBASE</sub></p>
       <p>A customer-support and ticket-management application with separate customer and administrator workflows.</p>
-      <ul>
-        <li>Customer authentication and support-request submission.</li>
-        <li>Ticket status tracking and real-time updates.</li>
-        <li>Customer and admin dashboards.</li>
-        <li>Knowledge-base and request-management workflows.</li>
-      </ul>
       <p><strong>Stack:</strong> JavaScript, React, Firebase Authentication, Firestore, Tailwind CSS.</p>
       <p align="center"><a href="https://github.com/omarasim6/Dern-Support-System"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-173F32?style=for-the-badge&logo=github&logoColor=white" alt="View DernSupport repository" /></a></p>
     </td>
@@ -127,12 +91,6 @@
       <h3 align="center">EcoTrack</h3>
       <p align="center"><sub>MOBILE DEVELOPMENT · FLUTTER · SUSTAINABILITY</sub></p>
       <p>A sustainability-focused mobile application built around environmental learning and habit engagement.</p>
-      <ul>
-        <li>Account and profile screens.</li>
-        <li>Educational lessons and interactive quizzes.</li>
-        <li>Progress, rewards, and user engagement features.</li>
-        <li>Flutter application with local persistence.</li>
-      </ul>
       <p><strong>Stack:</strong> Dart, Flutter, Riverpod, Shared Preferences.</p>
       <p align="center"><a href="https://github.com/omarasim6/EcoTrack-Sustainibility-App"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-173F32?style=for-the-badge&logo=github&logoColor=white" alt="View EcoTrack repository" /></a></p>
     </td>
