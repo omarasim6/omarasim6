@@ -69,16 +69,6 @@ A selection of projects I'm developing and maintaining.
 
 A connected smart clock combining embedded hardware with a Flutter companion application.
 
-**Key functionality:**
-- ESP32-based smart clock hardware.
-- Flutter mobile companion application.
-- Bluetooth Low Energy communication.
-- Alarm creation and management.
-- DS3231 real-time clock integration.
-- OLED display and environmental monitoring.
-- DHT22 temperature and humidity sensor.
-- Optional local AI integration using Ollama.
-
 **Technologies:** Dart, Flutter, ESP32, Arduino, C++, BLE, OLED, DHT22, DS3231.
 
 🔗 [Explore Repository](https://github.com/omarasim6/JARVIS-AI-Smart-Clock)
@@ -91,19 +81,7 @@ A connected smart clock combining embedded hardware with a Flutter companion app
 
 An AI-powered research assistant prototype exploring how intelligent systems can help users discover, organise, and understand academic research.
 
-**Key functionality:**
-- Research dashboard and paper library.
-- Curated research paper search.
-- AI-assisted research workflows.
-- Sage conversational assistant.
-- Research reports and saved searches.
-- Research alerts and weekly digests.
-- User authentication and subscription infrastructure.
-- Configurable local and cloud AI provider integrations.
-
 **Technologies:** Python, TypeScript, Next.js, FastAPI, PostgreSQL, Docker, Ollama, OpenAI APIs.
-
-**Research direction:** Expanding research-source integrations, retrieval capabilities, and evaluation of AI-generated research assistance.
 
 🔗 [Explore Repository](https://github.com/omarasim6/Synaptara-AI-Research-Assistant)
 
@@ -114,15 +92,6 @@ An AI-powered research assistant prototype exploring how intelligent systems can
 **Full-Stack Development | React | Firebase**
 
 A customer support and ticket management application designed to streamline communication between customers and administrators.
-
-**Key functionality:**
-- Customer registration and authentication.
-- Support ticket creation and tracking.
-- Real-time ticket updates.
-- Customer and administrator dashboards.
-- Role-based access workflows.
-- Knowledge base.
-- Responsive application interface.
 
 **Technologies:** JavaScript, React, Firebase, Firestore, Tailwind CSS.
 
@@ -136,14 +105,6 @@ A customer support and ticket management application designed to streamline comm
 
 A mobile application focused on environmental awareness, sustainable habits, and interactive learning.
 
-**Key functionality:**
-- User authentication and profiles.
-- Educational lessons.
-- Interactive environmental quizzes.
-- Learning progress and rewards.
-- Sustainability-focused content.
-- Mobile application interface.
-
 **Technologies:** Dart, Flutter, Riverpod, Shared Preferences.
 
 🔗 [Explore Repository](https://github.com/omarasim6/EcoTrack-Sustainibility-App)
@@ -155,16 +116,6 @@ A mobile application focused on environmental awareness, sustainable habits, and
 **Frontend Engineering | Next.js | UI/UX**
 
 A responsive e-commerce demonstration for a sustainable everyday products brand, developed as a university project.
-
-**Key functionality:**
-- Product catalogue and filtering.
-- Product detail pages.
-- Shopping cart and wishlist.
-- Product bundles and promotional offers.
-- Interactive checkout simulation.
-- Order tracking demonstration.
-- Product reviews and currency selection.
-- Responsive interface.
 
 **Technologies:** JavaScript, React, Next.js, Tailwind CSS, Zod, Docker.
 
