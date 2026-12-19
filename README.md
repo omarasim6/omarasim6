@@ -22,7 +22,6 @@
       <p><strong>I'm Omar Asim</strong>, a Computer Science student and developer interested in building useful software at the intersection of <strong>software engineering, artificial intelligence, and connected hardware</strong>.</p>
       <p>I enjoy taking ideas from research and system design through implementation, integration, testing, and iteration. My projects range from full-stack applications and AI-assisted research tools to mobile software and ESP32-based devices.</p>
       <p>I'm especially interested in understanding how systems work end-to-end: how interfaces communicate with APIs, how data is stored and retrieved, how AI features are evaluated, and how software can interact with the physical world.</p>
-      <p><strong>Currently:</strong> studying Computer Science at TMUC and developing projects in AI applications, full-stack engineering, Flutter, and IoT.</p>
     </td>
     <td width="36%" valign="middle" align="center">
       <img src="https://github.com/omarasim6.png" width="170" alt="Omar Asim GitHub avatar" />
