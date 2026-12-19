@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="profile-banner.svg" alt="Omar Asim | Software Engineering, AI and IoT" width="110%" />
+  <img src="profile-banner.svg" alt="Omar Asim | Software Engineering, AI and IoT" width="100%" />
 </p>
 
 <p align="center">
