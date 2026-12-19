@@ -1,11 +1,3 @@
-<!--
-  OMAR ASIM | GitHub Profile README
-  Profile repository: github.com/omarasim6/omarasim6
-
-  Visual direction: cream / warm white / dark forest green.
-  Keep project claims aligned with the current implementation.
--->
-
 <p align="center">
   <img src="./assets/profile-banner.svg" alt="Omar Asim | Software Engineering, AI and IoT" width="100%" />
 </p>
