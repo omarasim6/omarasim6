@@ -289,10 +289,6 @@ I'm open to:
   />
 </p>
 
-<p align="center">
-  <i>Statistics are generated dynamically from GitHub activity. Language distribution is not a measure of programming proficiency.</i>
-</p>
-
 ---
 
 ## 📬 Let's Connect
@@ -313,8 +309,4 @@ I'm always happy to connect with developers, engineers, researchers, students, a
 
 <p align="center">
   <b>Thanks for visiting my profile! 👋</b>
-</p>
-
-<p align="center">
-  <i>Building, experimenting, learning, and improving one project at a time.</i>
 </p>
