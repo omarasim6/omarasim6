@@ -30,12 +30,6 @@
   </tr>
 </table>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-Software_Engineering-173F32?style=flat-square" alt="Software Engineering" />
-  <img src="https://img.shields.io/badge/Exploring-AI_Engineering-315C49?style=flat-square" alt="AI Engineering" />
-  <img src="https://img.shields.io/badge/Building-Robotics_%26_IoT-557C66?style=flat-square" alt="Robotics and IoT" />
-</p>
-
 ---
 
 <h2 align="center" id="selected-projects">Selected projects</h2>
