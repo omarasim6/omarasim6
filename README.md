@@ -12,13 +12,6 @@
   <a href="#connect">CONNECT</a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/omarasim6"><img src="https://img.shields.io/badge/GitHub-omarasim6-173F32?style=flat-square&logo=github&logoColor=F7F4E9" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/omar-asim-2b716232b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-315C49?style=flat-square&logo=linkedin&logoColor=F7F4E9" alt="LinkedIn" /></a>
-  <a href="mailto:sunyasim@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-557C66?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Based_in-Islamabad%2C_PK-B18B55?style=flat-square&logo=googlemaps&logoColor=white" alt="Islamabad, Pakistan" />
-</p>
-
 ---
 
 <h2 align="center" id="about">About me</h2>
@@ -33,10 +26,6 @@
     </td>
     <td width="36%" valign="middle" align="center">
       <img src="https://github.com/omarasim6.png" width="170" alt="Omar Asim GitHub avatar" />
-      <br />
-      <strong>Islamabad, Pakistan</strong>
-      <br />
-      <sub>Software · AI · Embedded Systems</sub>
     </td>
   </tr>
 </table>
