@@ -1,17 +1,17 @@
 <p align="center">
   <img src="profile-banner-location-pin.png" alt="Omar Asim | Software Engineering, AI and IoT" width="100%" />
 </p><p align="center">
-  <a href="#about"><img src="nav-about.svg" height="50" alt="ABOUT" /></a>
+  <a href="#about"><img src="nav-about.svg" height="45" alt="ABOUT" /></a>
   &nbsp;
-  <a href="#selected-projects"><img src="nav-projects.svg" height="50" alt="PROJECTS" /></a>
+  <a href="#selected-projects"><img src="nav-projects.svg" height="45" alt="PROJECTS" /></a>
   &nbsp;
-  <a href="#technology"><img src="nav-technology.svg" height="50" alt="TECHNOLOGY" /></a>
+  <a href="#technology"><img src="nav-technology.svg" height="45" alt="TECHNOLOGY" /></a>
   &nbsp;
-  <a href="#research-interests"><img src="nav-research.svg" height="50" alt="RESEARCH" /></a>
+  <a href="#research-interests"><img src="nav-research.svg" height="45" alt="RESEARCH" /></a>
   &nbsp;
-  <a href="#beyond-code"><img src="nav-beyond-code.svg" height="50" alt="BEYOND CODE" /></a>
+  <a href="#beyond-code"><img src="nav-beyond-code.svg" height="45" alt="BEYOND CODE" /></a>
   &nbsp;
-  <a href="#github-activity"><img src="nav-activity.svg" height="50" alt="ACTIVITY" /></a>
+  <a href="#github-activity"><img src="nav-activity.svg" height="45" alt="ACTIVITY" /></a>
   &nbsp;
   <a href="#connect"><img src="nav-connect.svg" height="54" alt="CONNECT" /></a>
 </p><h2 align="center" id="about">About me</h2><p><strong>I'm Omar Asim</strong>, a Computer Science student and developer interested in building useful software at the intersection of software engineering, artificial intelligence, and connected hardware. I enjoy taking ideas from research and system design through implementation, integration, testing, and iteration. My projects range from full-stack applications and AI-assisted research tools to mobile software and ESP32-based devices. I'm especially interested in understanding how systems work end-to-end: how interfaces communicate with APIs, how data is stored and retrieved, how AI features are evaluated, and how software can interact with the physical world.</p><h2 align="center" id="selected-projects">Selected projects</h2><p align="center">A few projects that represent the areas I enjoy working in. Each repository includes its own implementation details and setup instructions.</p><table>
@@ -168,29 +168,29 @@
 </table><p align="center">I'm open to software engineering internships, research assistant opportunities, student collaborations, and meaningful open-source work.</p><h2 align="center" id="github-activity">GitHub activity</h2><p align="center">
   <img
     src="https://github-readme-stats.vercel.app/api?username=omarasim6&show_icons=true&include_all_commits=true&hide_border=true&bg_color=F4F1E8&title_color=173F32&text_color=405B4C&icon_color=557C66"
-    height="175"
+    height="150"
     alt="Omar's GitHub statistics"
   />
   <img
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=omarasim6&layout=compact&langs_count=8&hide_border=true&bg_color=F4F1E8&title_color=173F32&text_color=405B4C"
-    height="175"
+    height="150"
     alt="Most used languages"
   />
 </p><p align="center">
   <img
     src="https://streak-stats.demolab.com?user=omarasim6&hide_border=true&background=F4F1E8&ring=173F32&fire=B18B55&currStreakLabel=173F32&sideLabels=405B4C&dates=718274&currStreakNum=173F32&sideNums=173F32"
-    height="175"
+    height="150"
     alt="GitHub contribution streak"
   />
 </p><h2 align="center" id="connect">Let's connect</h2><p align="center">I'm always glad to connect with developers, engineers, researchers, and students who are building or exploring something interesting.</p><p align="center">
   <a href="https://github.com/omarasim6">
-    <img src="github-follow.svg" height="54" alt="Follow on GitHub" />
+    <img src="github-follow.svg" height="45" alt="Follow on GitHub" />
   </a>
   <a href="https://www.linkedin.com/in/omar-asim-2b716232b/">
-    <img src="linkedin-connect.svg" height="54" alt="Connect on LinkedIn" />
+    <img src="linkedin-connect.svg" height="45" alt="Connect on LinkedIn" />
   </a>
   <a href="mailto:sunyasim@gmail.com">
-    <img src="email-contact.svg" height="54" alt="Get in touch by email" />
+    <img src="email-contact.svg" height="45" alt="Get in touch by email" />
   </a>
 </p><p align="center">
   <strong>Build with purpose. Stay curious. Keep improving.</strong>
