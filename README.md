@@ -110,20 +110,17 @@
   <a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/fastapi/009688" alt="FastAPI" width="40" height="40" /></a>&nbsp;&nbsp;
   <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="Firebase" width="40" height="40" /></a>&nbsp;&nbsp;
   <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" height="40" /></a>&nbsp;&nbsp;
-  <a href="https://www.openapis.org/" target="_blank" rel="noreferrer"><img src="assets/tech-icons/rest-api.svg" alt="OpenAPI / REST APIs" width="40" height="40" /></a>
 </p>
 <h3 align="center">AI, Embedded Systems &amp; Tools</h3>
 <p align="center">
-  <a href="https://platform.openai.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/openai/412991" alt="OpenAI" width="40" height="40" /></a>&nbsp;&nbsp;
   <a href="https://ollama.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/ollama/000000" alt="Ollama" width="40" height="40" /></a>&nbsp;&nbsp;
   <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"><img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="Arduino" width="40" height="40" /></a>&nbsp;&nbsp;
-  <a href="https://www.espressif.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/espressif/espressif-icon.svg" alt="ESP32 / Espressif" width="40" height="40" /></a>&nbsp;&nbsp;
   <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" height="40" /></a>&nbsp;&nbsp;
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40" /></a>&nbsp;&nbsp;
   <a href="https://github.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" width="40" height="40" /></a>&nbsp;&nbsp;
   <a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="40" height="40" /></a>
 </p>
-<p align="center"><sub>LLM Applications&nbsp;&nbsp; · &nbsp;&nbsp;Retrieval-Augmented Generation (RAG)</sub></p>
+
 <h2 align="center" id="research-interests">Research & Areas of Interest</h2>
 <table align="center" width="65%" cellpadding="4" cellspacing="0">
   <tr>
