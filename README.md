@@ -1,6 +1,8 @@
 <p align="center">
   <img src="assets/profile-banner-location-pin.png" alt="Omar Asim | Software Engineering, AI and IoT" width="100%" />
-</p><p align="center">
+</p>
+
+<p align="center">
   <a href="#about"><img src="assets/nav-about.svg" height="42" alt="ABOUT" /></a>
   <a href="#selected-projects"><img src="assets/nav-projects.svg" height="42" alt="PROJECTS" /></a>
   <a href="#technology"><img src="assets/nav-technology.svg" height="42" alt="TECHNOLOGY" /></a>
@@ -8,9 +10,15 @@
   <a href="#beyond-code"><img src="assets/nav-beyond-code.svg" height="42" alt="BEYOND CODE" /></a>
   <a href="#github-activity"><img src="assets/nav-activity.svg" height="42" alt="ACTIVITY" /></a>
   <a href="#connect"><img src="assets/nav-connect.svg" height="42" alt="CONNECT" /></a>
-</p><h2 align="center" id="about">About Me</h2>
-<p><strong>I'm Omar Asim</strong>, a Computer Science student and developer interested in building useful software at the intersection of software engineering, artificial intelligence, and connected hardware. I enjoy taking ideas from research and system design through implementation, integration, testing, and iteration. My projects range from full-stack applications and AI-assisted research tools to mobile software and ESP32-based devices. I'm especially interested in how systems work end-to-end: how interfaces communicate with APIs, how data is stored and retrieved, how AI features are evaluated, and how software interacts with the physical world.</p><h2 align="center" id="selected-projects">Selected Projects</h2>
-<p align="center">A few projects that represent the areas I enjoy working in. Each repository includes its own implementation details and setup instructions.</p><table align="center" width="65%" cellpadding="4" cellspacing="0">
+</p>
+
+<h2 align="center" id="about">About Me</h2>
+<p><strong>I'm Omar Asim</strong>, a Computer Science student and developer interested in building useful software at the intersection of software engineering, artificial intelligence, and connected hardware. I enjoy taking ideas from research and system design through implementation, integration, testing, and iteration. My projects range from full-stack applications and AI-assisted research tools to mobile software and ESP32-based devices. I'm especially interested in how systems work end-to-end: how interfaces communicate with APIs, how data is stored and retrieved, how AI features are evaluated, and how software interacts with the physical world.</p>
+
+<h2 align="center" id="selected-projects">Selected Projects</h2>
+<p align="center">A few projects that represent the areas I enjoy working in. Each repository includes its own implementation details and setup instructions.</p>
+
+<table align="center" width="65%" cellpadding="4" cellspacing="0">
   <tr>
     <td width="50%" valign="top">
       <p align="center">
@@ -86,7 +94,10 @@
       <p><a href="https://github.com/omarasim6?tab=repositories"><img src="assets/explore-repositories.svg" height="32" alt="Explore all public repositories" /></a></p>
     </td>
   </tr>
-</table><h2 align="center" id="technology">Technology</h2>
+</table>
+
+
+<h2 align="center" id="technology">Technology</h2>
 <p align="center"><sub>Tools and technologies I've used across projects and experiments. This is a snapshot of my working toolkit, not a claim of equal proficiency in every item.</sub></p>
 <h3 align="center">Languages</h3>
 <p align="center">
@@ -143,7 +154,11 @@
       </ul>
     </td>
   </tr>
-</table><p align="center">I'm interested in research collaborations that combine careful investigation with practical experimentation and reproducible engineering.</p><h2 align="center" id="beyond-code">Beyond Code</h2>
+</table>
+
+<p align="center">I'm interested in research collaborations that combine careful investigation with practical experimentation and reproducible engineering.</p>
+
+<h2 align="center" id="beyond-code">Beyond Code</h2>
 <table align="center" width="65%" cellpadding="4" cellspacing="0">
   <tr>
     <td width="33%" valign="top" align="center">
@@ -162,7 +177,10 @@
       <p>NUST NERC and EME College robotics competitions, with hands-on LEGO EV3 and Arduino experience.</p>
     </td>
   </tr>
-</table><p align="center">I'm open to software engineering internships, research assistant opportunities, student collaborations, and meaningful open-source work.</p><h2 align="center" id="github-activity">GitHub Activity</h2>
+</table>
+
+
+<p align="center">I'm open to software engineering internships, research assistant opportunities, student collaborations, and meaningful open-source work.</p><h2 align="center" id="github-activity">GitHub Activity</h2>
 <p align="center">
   <img
     src="https://github-readme-stats.vercel.app/api?username=omarasim6&show_icons=true&include_all_commits=true&hide_border=true&bg_color=F4F1E8&title_color=173F32&text_color=405B4C&icon_color=557C66"
@@ -180,8 +198,14 @@
     height="160"
     alt="GitHub contribution streak"
   />
-</p><h2 align="center" id="connect">Let's Connect</h2>
-<p align="center">I'm always glad to connect with developers, engineers, researchers, and students who are building or exploring something interesting.</p><p align="center">
+</p>
+
+
+<h2 align="center" id="connect">Let's Connect</h2>
+
+<p align="center">I'm always glad to connect with developers, engineers, researchers, and students who are building or exploring something interesting.</p>
+
+<p align="center">
   <a href="https://github.com/omarasim6">
     <img src="assets/github-follow.svg" height="35" alt="Follow on GitHub" />
   </a>
@@ -191,7 +215,10 @@
   <a href="mailto:sunyasim@gmail.com">
     <img src="assets/email-contact.svg" height="35" alt="Get in touch by email" />
   </a>
-</p><p align="center">
+</p>
+
+
+<p align="center">
   <strong>Build with purpose. Stay curious. Keep improving.</strong>
   <br />
   <sub>Thanks for stopping by.</sub>
