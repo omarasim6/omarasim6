@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="profile-banner-location-pin.png" alt="Omar Asim | Software Engineering, AI and IoT" width="100%" />
+  <img src="assets/profile-banner-location-pin.png" alt="Omar Asim | Software Engineering, AI and IoT" width="100%" />
 </p><p align="center">
-  <a href="#about"><img src="nav-about.svg" height="42" alt="ABOUT" /></a>
-  <a href="#selected-projects"><img src="nav-projects.svg" height="42" alt="PROJECTS" /></a>
-  <a href="#technology"><img src="nav-technology.svg" height="42" alt="TECHNOLOGY" /></a>
-  <a href="#research-interests"><img src="nav-research.svg" height="42" alt="RESEARCH" /></a>
-  <a href="#beyond-code"><img src="nav-beyond-code.svg" height="42" alt="BEYOND CODE" /></a>
-  <a href="#github-activity"><img src="nav-activity.svg" height="42" alt="ACTIVITY" /></a>
-  <a href="#connect"><img src="nav-connect.svg" height="42" alt="CONNECT" /></a>
+  <a href="#about"><img src="assets/nav-about.svg" height="42" alt="ABOUT" /></a>
+  <a href="#selected-projects"><img src="assets/nav-projects.svg" height="42" alt="PROJECTS" /></a>
+  <a href="#technology"><img src="assets/nav-technology.svg" height="42" alt="TECHNOLOGY" /></a>
+  <a href="#research-interests"><img src="assets/nav-research.svg" height="42" alt="RESEARCH" /></a>
+  <a href="#beyond-code"><img src="assets/nav-beyond-code.svg" height="42" alt="BEYOND CODE" /></a>
+  <a href="#github-activity"><img src="assets/nav-activity.svg" height="42" alt="ACTIVITY" /></a>
+  <a href="#connect"><img src="assets/nav-connect.svg" height="42" alt="CONNECT" /></a>
 </p><h2 align="center" id="about">About Me</h2>
-<p><strong>I'm Omar Asim</strong>, a Computer Science student and developer interested in building useful software at the intersection of software engineering, artificial intelligence, and connected hardware. I enjoy taking ideas from research and system design through implementation, integration, testing, and iteration. My projects range from full-stack applications and AI-assisted research tools to mobile software and ESP32-based devices. I'm especially interested in understanding how systems work end-to-end: how interfaces communicate with APIs, how data is stored and retrieved, how AI features are evaluated, and how software can interact with the physical world.</p><h2 align="center" id="selected-projects">Selected Projects</h2>
+<p><strong>I'm Omar Asim</strong>, a Computer Science student and developer interested in building useful software at the intersection of software engineering, artificial intelligence, and connected hardware. I enjoy taking ideas from research and system design through implementation, integration, testing, and iteration. My projects range from full-stack applications and AI-assisted research tools to mobile software and ESP32-based devices. I'm especially interested in how systems work end-to-end: how interfaces communicate with APIs, how data is stored and retrieved, how AI features are evaluated, and how software interacts with the physical world.</p><h2 align="center" id="selected-projects">Selected Projects</h2>
 <p align="center">A few projects that represent the areas I enjoy working in. Each repository includes its own implementation details and setup instructions.</p><table align="center" width="65%" cellpadding="4" cellspacing="0">
   <tr>
     <td width="50%" valign="top">
@@ -22,7 +22,7 @@
       <p align="center"><sub>EMBEDDED SYSTEMS · FLUTTER · ESP32</sub></p>
       <p>A smart-clock prototype pairing an ESP32-based device with a Flutter companion app over Bluetooth Low Energy.</p>
       <p><strong>Stack:</strong> Dart, Flutter, C++, Arduino, ESP32, BLE.</p>
-      <p align="center"><a href="https://github.com/omarasim6/JARVIS-AI-Smart-Clock"><img src="view-repository.svg" height="32" alt="View repository" /></a></p>
+      <p align="center"><a href="https://github.com/omarasim6/JARVIS-AI-Smart-Clock"><img src="assets/view-repository.svg" height="32" alt="View repository" /></a></p>
     </td>
     <td width="50%" valign="top">
       <p align="center">
@@ -34,7 +34,7 @@
       <p align="center"><sub>AI APPLICATIONS · FULL STACK · RESEARCH</sub></p>
       <p>A full-stack research-assistant prototype exploring AI-supported research discovery, organisation, and information workflows.</p>
       <p><strong>Stack:</strong> TypeScript, Next.js, Python, FastAPI, PostgreSQL, Docker, Ollama.</p>
-      <p align="center"><a href="https://github.com/omarasim6/Synaptara-AI-Research-Assistant"><img src="view-repository.svg" height="32" alt="View repository" /></a></p>
+      <p align="center"><a href="https://github.com/omarasim6/Synaptara-AI-Research-Assistant"><img src="assets/view-repository.svg" height="32" alt="View repository" /></a></p>
     </td>
   </tr>
   <tr>
@@ -49,8 +49,8 @@
       <p>A responsive e-commerce demonstration for a sustainable everyday-products brand, built as a university project.</p>
       <p><strong>Stack:</strong> JavaScript, React, Next.js, Tailwind CSS, Zod, Docker.</p>
       <p align="center">
-        <a href="https://morrowe-webapp.vercel.app/"><img src="live-demo.svg" height="32" alt="Morrowe live demo" /></a>
-        <a href="https://github.com/omarasim6/morrowe-webapp"><img src="source.svg" height="32" alt="Morrowe source" /></a>
+        <a href="https://morrowe-webapp.vercel.app/"><img src="assets/live-demo.svg" height="32" alt="Morrowe live demo" /></a>
+        <a href="https://github.com/omarasim6/morrowe-webapp"><img src="assets/source.svg" height="32" alt="Morrowe source" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -63,7 +63,7 @@
       <p align="center"><sub>FULL STACK · REACT · FIREBASE</sub></p>
       <p>A customer-support and ticket-management application with separate customer and administrator workflows.</p>
       <p><strong>Stack:</strong> JavaScript, React, Firebase Authentication, Firestore, Tailwind CSS.</p>
-      <p align="center"><a href="https://github.com/omarasim6/Dern-Support-System"><img src="view-repository.svg" height="32" alt="View repository" /></a></p>
+      <p align="center"><a href="https://github.com/omarasim6/Dern-Support-System"><img src="assets/view-repository.svg" height="32" alt="View repository" /></a></p>
     </td>
   </tr>
   <tr>
@@ -77,17 +77,18 @@
       <p align="center"><sub>MOBILE DEVELOPMENT · FLUTTER · SUSTAINABILITY</sub></p>
       <p>A sustainability-focused mobile application built around environmental learning and habit engagement.</p>
       <p><strong>Stack:</strong> Dart, Flutter, Riverpod, Shared Preferences.</p>
-      <p align="center"><a href="https://github.com/omarasim6/EcoTrack-Sustainibility-App"><img src="view-repository.svg" height="32" alt="View repository" /></a></p>
+      <p align="center"><a href="https://github.com/omarasim6/EcoTrack-Sustainibility-App"><img src="assets/view-repository.svg" height="32" alt="View repository" /></a></p>
     </td>
     <td width="50%" valign="top" align="center">
       <br /><br />
-      <img src="building.svg" height="32" alt="Building" />
+      <img src="assets/building.svg" height="32" alt="Building" />
       <h3>More experiments</h3>
-      <p><a href="https://github.com/omarasim6?tab=repositories"><img src="explore-repositories.svg" height="32" alt="Explore all public repositories" /></a></p>
+      <p><a href="https://github.com/omarasim6?tab=repositories"><img src="assets/explore-repositories.svg" height="32" alt="Explore all public repositories" /></a></p>
     </td>
   </tr>
 </table><h2 align="center" id="technology">Technology</h2>
-<p align="center"><sub>Tools and technologies I've used across projects and experiments. This is a snapshot of my working toolkit, not a claim of equal proficiency in every item.</sub></p><h3 align="center">Languages</h3>
+<p align="center"><sub>Tools and technologies I've used across projects and experiments. This is a snapshot of my working toolkit, not a claim of equal proficiency in every item.</sub></p>
+<h3 align="center">Languages</h3>
 <p align="center">
   <a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40" /></a>&nbsp;&nbsp;
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="JavaScript" width="40" height="40" /></a>&nbsp;&nbsp;
@@ -109,7 +110,7 @@
   <a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/fastapi/009688" alt="FastAPI" width="40" height="40" /></a>&nbsp;&nbsp;
   <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="Firebase" width="40" height="40" /></a>&nbsp;&nbsp;
   <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" height="40" /></a>&nbsp;&nbsp;
-  <a href="https://www.openapis.org/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/openapis/openapis-icon.svg" alt="OpenAPI / REST APIs" width="40" height="40" /></a>
+  <a href="https://www.openapis.org/" target="_blank" rel="noreferrer"><img src="assets/tech-icons/rest-api.svg" alt="OpenAPI / REST APIs" width="40" height="40" /></a>
 </p>
 <h3 align="center">AI, Embedded Systems &amp; Tools</h3>
 <p align="center">
@@ -122,12 +123,7 @@
   <a href="https://github.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" width="40" height="40" /></a>&nbsp;&nbsp;
   <a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="40" height="40" /></a>
 </p>
-<p align="center">
-  <img src="assets/tech-icons/llm-applications.svg" height="40" alt="LLM applications icon" />&nbsp;&nbsp;
-  <img src="assets/tech-icons/rag.svg" height="40" alt="Retrieval-Augmented Generation icon" />
-  <br />
-  <sub>LLM Applications&nbsp;&nbsp; · &nbsp;&nbsp;Retrieval-Augmented Generation (RAG)</sub>
-</p>
+<p align="center"><sub>LLM Applications&nbsp;&nbsp; · &nbsp;&nbsp;Retrieval-Augmented Generation (RAG)</sub></p>
 <h2 align="center" id="research-interests">Research & Areas of Interest</h2>
 <table align="center" width="65%" cellpadding="4" cellspacing="0">
   <tr>
@@ -190,13 +186,13 @@
 </p><h2 align="center" id="connect">Let's Connect</h2>
 <p align="center">I'm always glad to connect with developers, engineers, researchers, and students who are building or exploring something interesting.</p><p align="center">
   <a href="https://github.com/omarasim6">
-    <img src="github-follow.svg" height="35" alt="Follow on GitHub" />
+    <img src="assets/github-follow.svg" height="35" alt="Follow on GitHub" />
   </a>
   <a href="https://www.linkedin.com/in/omar-asim-2b716232b/">
-    <img src="linkedin-connect.svg" height="35" alt="Connect on LinkedIn" />
+    <img src="assets/linkedin-connect.svg" height="35" alt="Connect on LinkedIn" />
   </a>
   <a href="mailto:sunyasim@gmail.com">
-    <img src="email-contact.svg" height="35" alt="Get in touch by email" />
+    <img src="assets/email-contact.svg" height="35" alt="Get in touch by email" />
   </a>
 </p><p align="center">
   <strong>Build with purpose. Stay curious. Keep improving.</strong>
