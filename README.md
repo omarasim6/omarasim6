@@ -3,15 +3,28 @@
 </p>
 
 <p align="center">
-  <a href="#about">ABOUT</a>&nbsp; · &nbsp;
-  <a href="#selected-projects">PROJECTS</a>&nbsp; · &nbsp;
-  <a href="#technology">TECHNOLOGY</a>&nbsp; · &nbsp;
-  <a href="#research-interests">RESEARCH</a>&nbsp; · &nbsp;
-  <a href="#beyond-code">BEYOND CODE</a>&nbsp; · &nbsp;
-  <a href="#github-activity">ACTIVITY</a>&nbsp; · &nbsp;
-  <a href="#connect">CONNECT</a>
+  <a href="#about">
+    <img src="https://img.shields.io/badge/ABOUT-173F32?style=for-the-badge" alt="About" />
+  </a>&nbsp;
+  <a href="#selected-projects">
+    <img src="https://img.shields.io/badge/PROJECTS-173F32?style=for-the-badge" alt="Projects" />
+  </a>&nbsp;
+  <a href="#technology">
+    <img src="https://img.shields.io/badge/TECHNOLOGY-173F32?style=for-the-badge" alt="Technology" />
+  </a>&nbsp;
+  <a href="#research-interests">
+    <img src="https://img.shields.io/badge/RESEARCH-173F32?style=for-the-badge" alt="Research" />
+  </a>&nbsp;
+  <a href="#beyond-code">
+    <img src="https://img.shields.io/badge/BEYOND_CODE-173F32?style=for-the-badge" alt="Beyond Code" />
+  </a>&nbsp;
+  <a href="#github-activity">
+    <img src="https://img.shields.io/badge/ACTIVITY-173F32?style=for-the-badge" alt="GitHub Activity" />
+  </a>&nbsp;
+  <a href="#connect">
+    <img src="https://img.shields.io/badge/CONNECT-173F32?style=for-the-badge" alt="Connect" />
+  </a>
 </p>
-
 
 <h2 align="center" id="about">About me</h2>
 
