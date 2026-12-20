@@ -22,7 +22,7 @@
       <p align="center"><sub>EMBEDDED SYSTEMS · FLUTTER · ESP32</sub></p>
       <p>A smart-clock prototype pairing an ESP32-based device with a Flutter companion app over Bluetooth Low Energy.</p>
       <p><strong>Stack:</strong> Dart, Flutter, C++, Arduino, ESP32, BLE.</p>
-      <p align="center"><a href="https://github.com/omarasim6/JARVIS-AI-Smart-Clock"><img src="view-repository.svg" height="25" alt="View repository" /></a></p>
+      <p align="center"><a href="https://github.com/omarasim6/JARVIS-AI-Smart-Clock"><img src="view-repository.svg" height="32" alt="View repository" /></a></p>
     </td>
     <td width="50%" valign="top">
       <p align="center">
@@ -34,7 +34,7 @@
       <p align="center"><sub>AI APPLICATIONS · FULL STACK · RESEARCH</sub></p>
       <p>A full-stack research-assistant prototype exploring AI-supported research discovery, organisation, and information workflows.</p>
       <p><strong>Stack:</strong> TypeScript, Next.js, Python, FastAPI, PostgreSQL, Docker, Ollama.</p>
-      <p align="center"><a href="https://github.com/omarasim6/Synaptara-AI-Research-Assistant"><img src="view-repository.svg" height="25" alt="View repository" /></a></p>
+      <p align="center"><a href="https://github.com/omarasim6/Synaptara-AI-Research-Assistant"><img src="view-repository.svg" height="32" alt="View repository" /></a></p>
     </td>
   </tr>
   <tr>
@@ -49,8 +49,8 @@
       <p>A responsive e-commerce demonstration for a sustainable everyday-products brand, built as a university project.</p>
       <p><strong>Stack:</strong> JavaScript, React, Next.js, Tailwind CSS, Zod, Docker.</p>
       <p align="center">
-        <a href="https://morrowe-webapp.vercel.app/"><img src="live-demo.svg" height="25" alt="Morrowe live demo" /></a>
-        <a href="https://github.com/omarasim6/morrowe-webapp"><img src="source.svg" height="25" alt="Morrowe source" /></a>
+        <a href="https://morrowe-webapp.vercel.app/"><img src="live-demo.svg" height="32" alt="Morrowe live demo" /></a>
+        <a href="https://github.com/omarasim6/morrowe-webapp"><img src="source.svg" height="32" alt="Morrowe source" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -63,7 +63,7 @@
       <p align="center"><sub>FULL STACK · REACT · FIREBASE</sub></p>
       <p>A customer-support and ticket-management application with separate customer and administrator workflows.</p>
       <p><strong>Stack:</strong> JavaScript, React, Firebase Authentication, Firestore, Tailwind CSS.</p>
-      <p align="center"><a href="https://github.com/omarasim6/Dern-Support-System"><img src="view-repository.svg" height="25" alt="View repository" /></a></p>
+      <p align="center"><a href="https://github.com/omarasim6/Dern-Support-System"><img src="view-repository.svg" height="32" alt="View repository" /></a></p>
     </td>
   </tr>
   <tr>
@@ -77,13 +77,13 @@
       <p align="center"><sub>MOBILE DEVELOPMENT · FLUTTER · SUSTAINABILITY</sub></p>
       <p>A sustainability-focused mobile application built around environmental learning and habit engagement.</p>
       <p><strong>Stack:</strong> Dart, Flutter, Riverpod, Shared Preferences.</p>
-      <p align="center"><a href="https://github.com/omarasim6/EcoTrack-Sustainibility-App"><img src="view-repository.svg" height="25" alt="View repository" /></a></p>
+      <p align="center"><a href="https://github.com/omarasim6/EcoTrack-Sustainibility-App"><img src="view-repository.svg" height="32" alt="View repository" /></a></p>
     </td>
     <td width="50%" valign="top" align="center">
       <br /><br />
-      <img src="building.svg" height="25" alt="Building" />
+      <img src="building.svg" height="32" alt="Building" />
       <h3>More experiments</h3>
-      <p><a href="https://github.com/omarasim6?tab=repositories"><img src="explore-repositories.svg" height="25" alt="Explore all public repositories" /></a></p>
+      <p><a href="https://github.com/omarasim6?tab=repositories"><img src="explore-repositories.svg" height="32" alt="Explore all public repositories" /></a></p>
     </td>
   </tr>
 </table><h2 align="center" id="technology">Technology</h2>
