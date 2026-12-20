@@ -89,41 +89,46 @@
 </table><h2 align="center" id="technology">Technology</h2>
 <p align="center"><sub>Tools and technologies I've used across projects and experiments. This is a snapshot of my working toolkit, not a claim of equal proficiency in every item.</sub></p><h3 align="center">Languages</h3>
 <p align="center">
-  <a href="https://www.python.org/"><img src="https://cdn.simpleicons.org/python/173F32?viewbox=auto" height="42" alt="Python" /><br /><sub>Python</sub></a>&nbsp;&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://cdn.simpleicons.org/javascript/173F32?viewbox=auto" height="42" alt="JavaScript" /><br /><sub>JavaScript</sub></a>&nbsp;&nbsp;
-  <a href="https://www.typescriptlang.org/"><img src="https://cdn.simpleicons.org/typescript/173F32?viewbox=auto" height="42" alt="TypeScript" /><br /><sub>TypeScript</sub></a>&nbsp;&nbsp;
-  <a href="https://dart.dev/"><img src="https://cdn.simpleicons.org/dart/173F32?viewbox=auto" height="42" alt="Dart" /><br /><sub>Dart</sub></a>&nbsp;&nbsp;
-  <a href="https://isocpp.org/"><img src="https://cdn.simpleicons.org/cplusplus/173F32?viewbox=auto" height="42" alt="C++" /><br /><sub>C++</sub></a>&nbsp;&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://cdn.simpleicons.org/html5/173F32?viewbox=auto" height="42" alt="HTML5" /><br /><sub>HTML5</sub></a>&nbsp;&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://cdn.simpleicons.org/css3/173F32?viewbox=auto" height="42" alt="CSS3" /><br /><sub>CSS3</sub></a>
-</p><h3 align="center">Frontend &amp; Mobile</h3>
+  <a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="JavaScript" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://dart.dev/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="Dart" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://isocpp.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="40" height="40" /></a>
+</p>
+<h3 align="center">Frontend &amp; Mobile</h3>
 <p align="center">
-  <a href="https://react.dev/"><img src="https://cdn.simpleicons.org/react/173F32?viewbox=auto" height="42" alt="React" /><br /><sub>React</sub></a>&nbsp;&nbsp;
-  <a href="https://nextjs.org/"><img src="https://cdn.simpleicons.org/nextdotjs/173F32?viewbox=auto" height="42" alt="Next.js" /><br /><sub>Next.js</sub></a>&nbsp;&nbsp;
-  <a href="https://flutter.dev/"><img src="https://cdn.simpleicons.org/flutter/173F32?viewbox=auto" height="42" alt="Flutter" /><br /><sub>Flutter</sub></a>&nbsp;&nbsp;
-  <a href="https://tailwindcss.com/"><img src="https://cdn.simpleicons.org/tailwindcss/173F32?viewbox=auto" height="42" alt="Tailwind CSS" /><br /><sub>Tailwind CSS</sub></a>
-</p><h3 align="center">Backend &amp; Data</h3>
+  <a href="https://react.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://nextjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://flutter.dev/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="Flutter" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="40" height="40" /></a>
+</p>
+<h3 align="center">Backend &amp; Data</h3>
 <p align="center">
-  <a href="https://fastapi.tiangolo.com/"><img src="https://cdn.simpleicons.org/fastapi/173F32?viewbox=auto" height="42" alt="FastAPI" /><br /><sub>FastAPI</sub></a>&nbsp;&nbsp;
-  <a href="https://firebase.google.com/"><img src="https://cdn.simpleicons.org/firebase/173F32?viewbox=auto" height="42" alt="Firebase" /><br /><sub>Firebase</sub></a>&nbsp;&nbsp;
-  <a href="https://www.postgresql.org/"><img src="https://cdn.simpleicons.org/postgresql/173F32?viewbox=auto" height="42" alt="PostgreSQL" /><br /><sub>PostgreSQL</sub></a>&nbsp;&nbsp;
-  <a href="https://www.openapis.org/"><img src="assets/tech-icons/rest-api.svg" height="42" alt="REST API icon" /><br /><sub>REST APIs</sub></a>
-</p><h3 align="center">AI, Embedded Systems &amp; Tools</h3>
+  <a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/fastapi/009688" alt="FastAPI" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="Firebase" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://www.openapis.org/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/openapis/openapis-icon.svg" alt="OpenAPI / REST APIs" width="40" height="40" /></a>
+</p>
+<h3 align="center">AI, Embedded Systems &amp; Tools</h3>
 <p align="center">
-  <a href="https://platform.openai.com/"><img src="https://cdn.simpleicons.org/openai/173F32?viewbox=auto" height="42" alt="OpenAI" /><br /><sub>OpenAI</sub></a>&nbsp;&nbsp;
-  <a href="https://ollama.com/"><img src="https://cdn.simpleicons.org/ollama/173F32?viewbox=auto" height="42" alt="Ollama" /><br /><sub>Ollama</sub></a>&nbsp;&nbsp;
-  <a href="https://www.arduino.cc/"><img src="https://cdn.simpleicons.org/arduino/173F32?viewbox=auto" height="42" alt="Arduino" /><br /><sub>Arduino</sub></a>&nbsp;&nbsp;
-  <a href="https://www.espressif.com/"><img src="https://cdn.simpleicons.org/espressif/173F32?viewbox=auto" height="42" alt="Espressif ESP32" /><br /><sub>ESP32 / Espressif</sub></a>&nbsp;&nbsp;
-  <a href="https://www.docker.com/"><img src="https://cdn.simpleicons.org/docker/173F32?viewbox=auto" height="42" alt="Docker" /><br /><sub>Docker</sub></a>&nbsp;&nbsp;
-  <a href="https://git-scm.com/"><img src="https://cdn.simpleicons.org/git/173F32?viewbox=auto" height="42" alt="Git" /><br /><sub>Git</sub></a>&nbsp;&nbsp;
-  <a href="https://www.figma.com/"><img src="https://cdn.simpleicons.org/figma/173F32?viewbox=auto" height="42" alt="Figma" /><br /><sub>Figma</sub></a>
+  <a href="https://platform.openai.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/openai/412991" alt="OpenAI" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://ollama.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/ollama/000000" alt="Ollama" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"><img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="Arduino" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://www.espressif.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/espressif/espressif-icon.svg" alt="ESP32 / Espressif" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="40" height="40" /></a>
 </p>
 <p align="center">
-  <img src="assets/tech-icons/llm-applications.svg" height="42" alt="LLM applications icon" />&nbsp;&nbsp;
-  <img src="assets/tech-icons/rag.svg" height="42" alt="Retrieval-Augmented Generation icon" />
+  <img src="assets/tech-icons/llm-applications.svg" height="40" alt="LLM applications icon" />&nbsp;&nbsp;
+  <img src="assets/tech-icons/rag.svg" height="40" alt="Retrieval-Augmented Generation icon" />
   <br />
   <sub>LLM Applications&nbsp;&nbsp; · &nbsp;&nbsp;Retrieval-Augmented Generation (RAG)</sub>
-</p><h2 align="center" id="research-interests">Research & Areas of Interest</h2>
+</p>
+<h2 align="center" id="research-interests">Research & Areas of Interest</h2>
 <table align="center" width="65%" cellpadding="4" cellspacing="0">
   <tr>
     <td width="50%" valign="top">
