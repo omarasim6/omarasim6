@@ -81,7 +81,7 @@
     </td>
     <td width="50%" valign="top" align="center">
       <br /><br />
-      <img src="assets/buttons/building.svg" height="25" alt="Building" />
+      <img src="building.svg" height="25" alt="Building" />
       <h3>More experiments</h3>
       <p><a href="https://github.com/omarasim6?tab=repositories"><img src="explore-repositories.svg" height="25" alt="Explore all public repositories" /></a></p>
     </td>
