@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f1e8">
+  <meta name="description" content="Omar Asim — Computer Science student and developer interested in software engineering, artificial intelligence, and connected hardware.">
+  <title>Omar Asim | Software Engineering, AI & IoT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="site-shell">
+    <header class="hero" aria-label="Profile banner">
+      <img class="hero-banner" src="assets/profile-banner-location-pin.png" alt="Illustrated profile banner with a developer working at a laptop">
+    </header>
+
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <span aria-hidden="true">·</span>
+      <a href="#selected-projects">Projects</a>
+      <span aria-hidden="true">·</span>
+      <a href="#technology">Technology</a>
+      <span aria-hidden="true">·</span>
+      <a href="#research-interests">Research</a>
+      <span aria-hidden="true">·</span>
+      <a href="#beyond-code">Beyond code</a>
+      <span aria-hidden="true">·</span>
+      <a href="#github-activity">Activity</a>
+      <span aria-hidden="true">·</span>
+      <a href="#connect">Connect</a>
+    </nav>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">A little introduction</p>
+        <h1>About me</h1>
+      </div>
+      <p class="about-copy"><strong>I'm Omar Asim</strong>, a Computer Science student and developer interested in building useful software at the intersection of software engineering, artificial intelligence, and connected hardware. I enjoy taking ideas from research and system design through implementation, integration, testing, and iteration. My projects range from full-stack applications and AI-assisted research tools to mobile software and ESP32-based devices. I'm especially interested in understanding how systems work end-to-end: how interfaces communicate with APIs, how data is stored and retrieved, how AI features are evaluated, and how software can interact with the physical world.</p>
+    </section>
+
+    <section class="section" id="selected-projects">
+      <div class="section-heading centered-heading">
+        <p class="eyebrow">Selected work</p>
+        <h2>Selected projects</h2>
+        <p class="section-intro">A few projects that represent the areas I enjoy working in. Each repository includes its own implementation details and setup instructions.</p>
+      </div>
+
+      <div class="project-grid" role="list" aria-label="Selected projects">
+        <article class="project-item" role="listitem">
+          <a class="project-image" href="https://github.com/omarasim6/JARVIS-AI-Smart-Clock" target="_blank" rel="noreferrer">
+            <img src="https://raw.githubusercontent.com/omarasim6/JARVIS-AI-Smart-Clock/main/Images/Clock%20Picture.png" alt="JARVIS smart clock hardware" loading="lazy">
+          </a>
+          <h3>JARVIS AI Smart Clock</h3>
+          <p class="project-label">Embedded systems · Flutter · ESP32</p>
+          <p>A smart-clock prototype pairing an ESP32-based device with a Flutter companion app over Bluetooth Low Energy.</p>
+          <p class="stack"><strong>Stack:</strong> Dart, Flutter, C++, Arduino, ESP32, BLE.</p>
+          <a class="action-link" href="https://github.com/omarasim6/JARVIS-AI-Smart-Clock" target="_blank" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="project-item" role="listitem">
+          <a class="project-image" href="https://github.com/omarasim6/Synaptara-AI-Research-Assistant" target="_blank" rel="noreferrer">
+            <img src="https://raw.githubusercontent.com/omarasim6/Synaptara-AI-Research-Assistant/main/Synaptara/public/icon.png" alt="Synaptara application icon" loading="lazy">
+          </a>
+          <h3>Synaptara</h3>
+          <p class="project-label">AI applications · Full stack · Research</p>
+          <p>A full-stack research-assistant prototype exploring AI-supported research discovery, organisation, and information workflows.</p>
+          <p class="stack"><strong>Stack:</strong> TypeScript, Next.js, Python, FastAPI, PostgreSQL, Docker, Ollama.</p>
+          <a class="action-link" href="https://github.com/omarasim6/Synaptara-AI-Research-Assistant" target="_blank" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="project-item" role="listitem">
+          <a class="project-image logo-image" href="https://morrowe-webapp.vercel.app/" target="_blank" rel="noreferrer">
+            <img src="https://raw.githubusercontent.com/omarasim6/morrowe-webapp/main/public/brand/logo-mark.png" alt="Morrowe brand mark" loading="lazy">
+          </a>
+          <h3>Morrowe</h3>
+          <p class="project-label">Frontend engineering · Next.js · UI/UX</p>
+          <p>A responsive e-commerce demonstration for a sustainable everyday-products brand, built as a university project.</p>
+          <p class="stack"><strong>Stack:</strong> JavaScript, React, Next.js, Tailwind CSS, Zod, Docker.</p>
+          <div class="project-actions">
+            <a class="action-link" href="https://morrowe-webapp.vercel.app/" target="_blank" rel="noreferrer">Live demo <span aria-hidden="true">↗</span></a>
+            <a class="action-link" href="https://github.com/omarasim6/morrowe-webapp" target="_blank" rel="noreferrer">Source <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-item" role="listitem">
+          <a class="project-image logo-image" href="https://github.com/omarasim6/Dern-Support-System" target="_blank" rel="noreferrer">
+            <img src="https://raw.githubusercontent.com/omarasim6/Dern-Support-System/main/public/Dern-Support%20logo.png" alt="DernSupport logo" loading="lazy">
+          </a>
+          <h3>DernSupport</h3>
+          <p class="project-label">Full stack · React · Firebase</p>
+          <p>A customer-support and ticket-management application with separate customer and administrator workflows.</p>
+          <p class="stack"><strong>Stack:</strong> JavaScript, React, Firebase Authentication, Firestore, Tailwind CSS.</p>
+          <a class="action-link" href="https://github.com/omarasim6/Dern-Support-System" target="_blank" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="project-item" role="listitem">
+          <a class="project-image logo-image" href="https://github.com/omarasim6/EcoTrack-Sustainibility-App" target="_blank" rel="noreferrer">
+            <img src="https://raw.githubusercontent.com/omarasim6/EcoTrack-Sustainibility-App/main/Assets/Logo.png" alt="EcoTrack logo" loading="lazy">
+          </a>
+          <h3>EcoTrack</h3>
+          <p class="project-label">Mobile development · Flutter · Sustainability</p>
+          <p>A sustainability-focused mobile application built around environmental learning and habit engagement.</p>
+          <p class="stack"><strong>Stack:</strong> Dart, Flutter, Riverpod, Shared Preferences.</p>
+          <a class="action-link" href="https://github.com/omarasim6/EcoTrack-Sustainibility-App" target="_blank" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="project-item more-projects" role="listitem">
+          <span class="status-pill">Building</span>
+          <h3>More experiments</h3>
+          <p>Small explorations, prototypes, and ideas in progress.</p>
+          <a class="action-link" href="https://github.com/omarasim6?tab=repositories" target="_blank" rel="noreferrer">Explore all public repositories <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="technology">
+      <div class="section-heading centered-heading">
+        <p class="eyebrow">Tools of the trade</p>
+        <h2>Technology</h2>
+        <p class="section-intro">Tools and technologies I've used across projects and experiments. This is a snapshot of my working toolkit, not a claim of equal proficiency in every item.</p>
+      </div>
+
+      <div class="technology-list">
+        <div class="technology-row">
+          <h3>Languages</h3>
+          <div class="badge-list">
+            <img src="https://img.shields.io/badge/Python-173F32?style=flat-square&logo=python&logoColor=F7F4E9" alt="Python">
+            <img src="https://img.shields.io/badge/JavaScript-173F32?style=flat-square&logo=javascript&logoColor=F7F4E9" alt="JavaScript">
+            <img src="https://img.shields.io/badge/TypeScript-173F32?style=flat-square&logo=typescript&logoColor=F7F4E9" alt="TypeScript">
+            <img src="https://img.shields.io/badge/Dart-173F32?style=flat-square&logo=dart&logoColor=F7F4E9" alt="Dart">
+            <img src="https://img.shields.io/badge/C%2B%2B-173F32?style=flat-square&logo=cplusplus&logoColor=F7F4E9" alt="C++">
+            <img src="https://img.shields.io/badge/HTML5-173F32?style=flat-square&logo=html5&logoColor=F7F4E9" alt="HTML5">
+            <img src="https://img.shields.io/badge/CSS3-173F32?style=flat-square&logo=css3&logoColor=F7F4E9" alt="CSS3">
+          </div>
+        </div>
+        <div class="technology-row">
+          <h3>Frontend &amp; Mobile</h3>
+          <div class="badge-list">
+            <img src="https://img.shields.io/badge/React-315C49?style=flat-square&logo=react&logoColor=white" alt="React">
+            <img src="https://img.shields.io/badge/Next.js-315C49?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+            <img src="https://img.shields.io/badge/Flutter-315C49?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
+            <img src="https://img.shields.io/badge/Tailwind_CSS-315C49?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+          </div>
+        </div>
+        <div class="technology-row">
+          <h3>Backend &amp; Data</h3>
+          <div class="badge-list">
+            <img src="https://img.shields.io/badge/FastAPI-557C66?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+            <img src="https://img.shields.io/badge/Firebase-557C66?style=flat-square&logo=firebase&logoColor=white" alt="Firebase">
+            <img src="https://img.shields.io/badge/PostgreSQL-557C66?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+            <img src="https://img.shields.io/badge/REST_APIs-557C66?style=flat-square" alt="REST APIs">
+          </div>
+        </div>
+        <div class="technology-row">
+          <h3>AI, Embedded Systems &amp; Tools</h3>
+          <div class="badge-list">
+            <img src="https://img.shields.io/badge/LLM_Applications-315C49?style=flat-square" alt="LLM applications">
+            <img src="https://img.shields.io/badge/RAG-315C49?style=flat-square" alt="RAG">
+            <img src="https://img.shields.io/badge/Ollama-315C49?style=flat-square&logo=ollama&logoColor=white" alt="Ollama">
+            <img src="https://img.shields.io/badge/OpenAI-315C49?style=flat-square&logo=openai&logoColor=white" alt="OpenAI">
+            <img src="https://img.shields.io/badge/Arduino-557C66?style=flat-square&logo=arduino&logoColor=white" alt="Arduino">
+            <img src="https://img.shields.io/badge/ESP32-557C66?style=flat-square&logo=espressif&logoColor=white" alt="ESP32">
+            <img src="https://img.shields.io/badge/Docker-557C66?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+            <img src="https://img.shields.io/badge/Git-557C66?style=flat-square&logo=git&logoColor=white" alt="Git">
+            <img src="https://img.shields.io/badge/Figma-557C66?style=flat-square&logo=figma&logoColor=white" alt="Figma">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="research-interests">
+      <div class="section-heading centered-heading">
+        <p class="eyebrow">What I explore</p>
+        <h2>Research &amp; areas of interest</h2>
+      </div>
+      <div class="interest-grid" role="list" aria-label="Research interests">
+        <article class="interest-item" role="listitem">
+          <h3>Artificial Intelligence</h3>
+          <ul>
+            <li>LLM-powered applications and assistants</li>
+            <li>Retrieval-Augmented Generation</li>
+            <li>AI agents and workflow automation</li>
+            <li>Evaluation and reliability of AI systems</li>
+          </ul>
+        </article>
+        <article class="interest-item" role="listitem">
+          <h3>Robotics &amp; Connected Systems</h3>
+          <ul>
+            <li>AI and robotics integration</li>
+            <li>Embedded systems and IoT</li>
+            <li>Computer vision</li>
+            <li>Human-centred intelligent systems</li>
+          </ul>
+        </article>
+      </div>
+      <p class="section-note">I'm interested in research collaborations that combine careful investigation with practical experimentation and reproducible engineering.</p>
+    </section>
+
+    <section class="section" id="beyond-code">
+      <div class="section-heading centered-heading">
+        <p class="eyebrow">Outside the editor</p>
+        <h2>Beyond code</h2>
+      </div>
+      <div class="achievement-grid" role="list" aria-label="Beyond code highlights">
+        <article class="achievement-item" role="listitem">
+          <h3>Debating</h3>
+          <p class="achievement-metric">5+ years</p>
+          <p>25+ tournaments, with experience in research, argumentation, public speaking, and critical analysis.</p>
+        </article>
+        <article class="achievement-item" role="listitem">
+          <h3>Model UN</h3>
+          <p class="achievement-metric">15 conferences</p>
+          <p>2 Best Delegate, 4 Outstanding Delegate, and 4 Honourable Mention awards.</p>
+        </article>
+        <article class="achievement-item" role="listitem">
+          <h3>Robotics</h3>
+          <p class="achievement-metric">2 quarter-final finishes</p>
+          <p>NUST NERC and EME College robotics competitions, with hands-on LEGO EV3 and Arduino experience.</p>
+        </article>
+      </div>
+      <p class="section-note">I'm open to software engineering internships, research assistant opportunities, student collaborations, and meaningful open-source work.</p>
+    </section>
+
+    <section class="section" id="github-activity">
+      <div class="section-heading centered-heading">
+        <p class="eyebrow">A snapshot of my work</p>
+        <h2>GitHub activity</h2>
+      </div>
+      <div class="stats-grid">
+        <img src="https://github-readme-stats.vercel.app/api?username=omarasim6&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true&amp;bg_color=F4F1E8&amp;title_color=173F32&amp;text_color=405B4C&amp;icon_color=557C66" alt="Omar's GitHub statistics" loading="lazy">
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=omarasim6&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;bg_color=F4F1E8&amp;title_color=173F32&amp;text_color=405B4C" alt="Most used languages" loading="lazy">
+        <img class="streak-stat" src="https://streak-stats.demolab.com?user=omarasim6&amp;hide_border=true&amp;background=F4F1E8&amp;ring=173F32&amp;fire=B18B55&amp;currStreakLabel=173F32&amp;sideLabels=405B4C&amp;dates=718274&amp;currStreakNum=173F32&amp;sideNums=173F32" alt="GitHub contribution streak" loading="lazy">
+      </div>
+    </section>
+
+    <section class="section connect-section" id="connect">
+      <div class="section-heading centered-heading">
+        <p class="eyebrow">Have something in mind?</p>
+        <h2>Let's connect</h2>
+        <p class="section-intro">I'm always glad to connect with developers, engineers, researchers, and students who are building or exploring something interesting.</p>
+      </div>
+      <div class="connect-links">
+        <a href="https://github.com/omarasim6" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        <a href="https://www.linkedin.com/in/omar-asim-2b716232b/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a href="mailto:sunyasim@gmail.com">Email <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p><strong>Build with purpose. Stay curious. Keep improving.</strong></p>
+      <p>Thanks for stopping by.</p>
+    </footer>
+  </main>
+</body>
+</html>
