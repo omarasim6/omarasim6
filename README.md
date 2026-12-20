@@ -168,29 +168,29 @@
 </table><p align="center">I'm open to software engineering internships, research assistant opportunities, student collaborations, and meaningful open-source work.</p><h2 align="center" id="github-activity">GitHub activity</h2><p align="center">
   <img
     src="https://github-readme-stats.vercel.app/api?username=omarasim6&show_icons=true&include_all_commits=true&hide_border=true&bg_color=F4F1E8&title_color=173F32&text_color=405B4C&icon_color=557C66"
-    height="150"
+    height="175"
     alt="Omar's GitHub statistics"
   />
   <img
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=omarasim6&layout=compact&langs_count=8&hide_border=true&bg_color=F4F1E8&title_color=173F32&text_color=405B4C"
-    height="150"
+    height="175"
     alt="Most used languages"
   />
 </p><p align="center">
   <img
     src="https://streak-stats.demolab.com?user=omarasim6&hide_border=true&background=F4F1E8&ring=173F32&fire=B18B55&currStreakLabel=173F32&sideLabels=405B4C&dates=718274&currStreakNum=173F32&sideNums=173F32"
-    height="150"
+    height="175"
     alt="GitHub contribution streak"
   />
 </p><h2 align="center" id="connect">Let's connect</h2><p align="center">I'm always glad to connect with developers, engineers, researchers, and students who are building or exploring something interesting.</p><p align="center">
   <a href="https://github.com/omarasim6">
-    <img src="github-follow.svg" height="45" alt="Follow on GitHub" />
+    <img src="github-follow.svg" height="35" alt="Follow on GitHub" />
   </a>
   <a href="https://www.linkedin.com/in/omar-asim-2b716232b/">
-    <img src="linkedin-connect.svg" height="45" alt="Connect on LinkedIn" />
+    <img src="linkedin-connect.svg" height="35" alt="Connect on LinkedIn" />
   </a>
   <a href="mailto:sunyasim@gmail.com">
-    <img src="email-contact.svg" height="45" alt="Get in touch by email" />
+    <img src="email-contact.svg" height="35" alt="Get in touch by email" />
   </a>
 </p><p align="center">
   <strong>Build with purpose. Stay curious. Keep improving.</strong>
