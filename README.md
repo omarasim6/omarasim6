@@ -1,19 +1,19 @@
 <p align="center">
   <img src="profile-banner-location-pin.png" alt="Omar Asim | Software Engineering, AI and IoT" width="100%" />
 </p><p align="center">
-  <a href="#about"><img src="buttons/nav-about.svg" height="54" alt="ABOUT" /></a>
+  <a href="#about"><img src="nav-about.svg" height="54" alt="ABOUT" /></a>
   &nbsp;
-  <a href="#selected-projects"><img src="buttons/nav-projects.svg" height="54" alt="PROJECTS" /></a>
+  <a href="#selected-projects"><img src="nav-projects.svg" height="54" alt="PROJECTS" /></a>
   &nbsp;
-  <a href="#technology"><img src="buttons/nav-technology.svg" height="54" alt="TECHNOLOGY" /></a>
+  <a href="#technology"><img src="nav-technology.svg" height="54" alt="TECHNOLOGY" /></a>
   &nbsp;
-  <a href="#research-interests"><img src="buttons/nav-research.svg" height="54" alt="RESEARCH" /></a>
+  <a href="#research-interests"><img src="nav-research.svg" height="54" alt="RESEARCH" /></a>
   &nbsp;
-  <a href="#beyond-code"><img src="buttons/nav-beyond-code.svg" height="54" alt="BEYOND CODE" /></a>
+  <a href="#beyond-code"><img src="nav-beyond-code.svg" height="54" alt="BEYOND CODE" /></a>
   &nbsp;
-  <a href="#github-activity"><img src="buttons/nav-activity.svg" height="54" alt="ACTIVITY" /></a>
+  <a href="#github-activity"><img src="nav-activity.svg" height="54" alt="ACTIVITY" /></a>
   &nbsp;
-  <a href="#connect"><img src="buttons/nav-connect.svg" height="54" alt="CONNECT" /></a>
+  <a href="#connect"><img src="nav-connect.svg" height="54" alt="CONNECT" /></a>
 </p><h2 align="center" id="about">About me</h2><p><strong>I'm Omar Asim</strong>, a Computer Science student and developer interested in building useful software at the intersection of software engineering, artificial intelligence, and connected hardware. I enjoy taking ideas from research and system design through implementation, integration, testing, and iteration. My projects range from full-stack applications and AI-assisted research tools to mobile software and ESP32-based devices. I'm especially interested in understanding how systems work end-to-end: how interfaces communicate with APIs, how data is stored and retrieved, how AI features are evaluated, and how software can interact with the physical world.</p><h2 align="center" id="selected-projects">Selected projects</h2><p align="center">A few projects that represent the areas I enjoy working in. Each repository includes its own implementation details and setup instructions.</p><table>
   <tr>
     <td width="50%" valign="top">
@@ -184,13 +184,13 @@
   />
 </p><h2 align="center" id="connect">Let's connect</h2><p align="center">I'm always glad to connect with developers, engineers, researchers, and students who are building or exploring something interesting.</p><p align="center">
   <a href="https://github.com/omarasim6">
-    <img src="assets/buttons/github-follow.svg" height="54" alt="Follow on GitHub" />
+    <img src="github-follow.svg" height="54" alt="Follow on GitHub" />
   </a>
   <a href="https://www.linkedin.com/in/omar-asim-2b716232b/">
-    <img src="assets/buttons/linkedin-connect.svg" height="54" alt="Connect on LinkedIn" />
+    <img src="linkedin-connect.svg" height="54" alt="Connect on LinkedIn" />
   </a>
   <a href="mailto:sunyasim@gmail.com">
-    <img src="assets/buttons/email-contact.svg" height="54" alt="Get in touch by email" />
+    <img src="email-contact.svg" height="54" alt="Get in touch by email" />
   </a>
 </p><p align="center">
   <strong>Build with purpose. Stay curious. Keep improving.</strong>
